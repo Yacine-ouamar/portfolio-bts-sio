@@ -214,3 +214,16 @@ $("#footer").textContent = `© ${new Date().getFullYear()} ${nomComplet} · BTS 
 /* ---------- Menu mobile ---------- */
 $("#burger").addEventListener("click", () => $("#menu").classList.toggle("open"));
 document.querySelectorAll("#menu a").forEach((a) => a.addEventListener("click", () => $("#menu").classList.remove("open")));
+/* ---------- Thème clair / sombre ---------- */
+const themeBtn = $("#theme-toggle");
+function setThemeLabel() {
+  const light = document.documentElement.getAttribute("data-theme") === "light";
+  themeBtn.setAttribute("aria-label", light ? "Passer en mode sombre" : "Passer en mode clair");
+}
+setThemeLabel();
+themeBtn.addEventListener("click", () => {
+  const next = document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light";
+  document.documentElement.setAttribute("data-theme", next);
+  try { localStorage.setItem("theme", next); } catch (e) {}
+  setThemeLabel();
+});
