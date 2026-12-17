@@ -39,11 +39,12 @@ const PROFIL = {
 };
 
 /* CENTRES D'INTÉRÊT */
+/* icone : "voyage", "sport", "tech" ou "gaming" */
 const INTERETS = [
-  { icone: "✈️", titre: "Voyages", desc: "Vietnam, Sri Lanka, Maroc, Italie : découvrir d'autres cultures et sortir de ma zone de confort." },
-  { icone: "🥊", titre: "Sport", desc: "Boxe et football : discipline, persévérance et esprit d'équipe." },
-  { icone: "💡", titre: "Nouvelles technologies", desc: "Je suis les innovations du numérique et j'aime tester les nouveaux outils." },
-  { icone: "🎮", titre: "Gaming", desc: "Une passion qui m'a donné le goût de l'informatique et du matériel." },
+  { icone: "voyage", titre: "Voyages", desc: "Vietnam, Sri Lanka, Maroc, Italie : découvrir d'autres cultures et sortir de ma zone de confort." },
+  { icone: "sport", titre: "Sport", desc: "Boxe et football : discipline, persévérance et esprit d'équipe." },
+  { icone: "tech", titre: "Nouvelles technologies", desc: "Je suis les innovations du numérique et j'aime tester les nouveaux outils." },
+  { icone: "gaming", titre: "Gaming", desc: "Une passion qui m'a donné le goût de l'informatique et du matériel." },
 ];
 
 const FORMATION = [

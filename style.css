@@ -119,7 +119,9 @@ h4 { font-size: 1rem; margin-bottom: .4rem; }
 .interests { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; }
 .interest { display: flex; gap: .8rem; align-items: flex-start; padding: 1rem; border-radius: 12px; background: var(--soft); border: 1px solid var(--border); transition: transform .2s, border-color .2s; }
 .interest:hover { transform: translateY(-3px); border-color: var(--accent-2); }
-.interest .emoji { font-size: 1.6rem; line-height: 1; }
+.ico-int { width: 40px; height: 40px; background: rgba(167,139,250,.12); color: var(--accent-2); }
+.ico-int svg { width: 20px; height: 20px; }
+.interest:hover .ico-int { background: var(--accent-2); color: var(--card); }
 .interest strong { display: block; font-size: .95rem; margin-bottom: .2rem; }
 .interest p { font-size: .82rem; color: var(--muted); line-height: 1.45; }
 .about-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 2.5rem; }
