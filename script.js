@@ -4,7 +4,6 @@ const nomComplet = `${PROFIL.prenom} ${PROFIL.nom}`;
 
 /* ---------- En-tête & accueil ---------- */
 document.title = `${nomComplet} – Portfolio BTS SIO SISR`;
-$("#nav-name").textContent = PROFIL.prenom.toLowerCase();
 $("#hero-name").textContent = nomComplet;
 $("#hero-tag").textContent = PROFIL.titre;
 $("#hero-accroche").textContent = PROFIL.accroche;
