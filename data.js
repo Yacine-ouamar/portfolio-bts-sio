@@ -34,7 +34,7 @@ const PROFIL = {
   linkedin: "https://www.linkedin.com/in/yacine-ouamar-98b60a228/",
   github: "https://github.com/Yacine-ouamar",
   photo: "photo.jpg", // mets ta photo dans le dossier portfolio avec ce nom (laisse "" pour ne pas en afficher)
-  cv: "", // ex : "docs/cv.pdf" quand tu auras mis ton CV dans le dossier docs
+  cv: "docs/CV_Yacine_Ouamar.pdf",
   tableauSynthese: "docs/Tableau_de_synthese_E5_OUAMAR_Yacine.xlsx", // ex : "docs/tableau-de-synthese.pdf"
 };
 
