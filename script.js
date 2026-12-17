@@ -230,3 +230,21 @@ themeBtn.addEventListener("click", () => {
   try { localStorage.setItem("theme", next); } catch (e) {}
   setThemeLabel();
 });
+
+/* ---------- En-tête : ombre au défilement + section active ---------- */
+const navBar = document.querySelector(".nav");
+const onScroll = () => navBar.classList.toggle("scrolled", window.scrollY > 10);
+onScroll();
+window.addEventListener("scroll", onScroll, { passive: true });
+
+const navLinks = [...document.querySelectorAll("#menu a")];
+const spySections = navLinks.map((a) => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+function updateActive() {
+  const y = window.scrollY + 120;
+  let current = null;
+  spySections.forEach((sec) => { if (sec.offsetTop <= y) current = sec.id; });
+  if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 4) current = spySections.at(-1)?.id;
+  navLinks.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + current));
+}
+updateActive();
+window.addEventListener("scroll", updateActive, { passive: true });
